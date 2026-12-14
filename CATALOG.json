@@ -3,7 +3,7 @@
  "author": "Charles T. Munger",
  "generated": "December 13, 2026",
  "total_documents": 104,
- "total_stories": 128,
+ "total_stories": 133,
  "by_folder": {
   "01-speeches-and-talks": 11,
   "02-berkshire-meeting-remarks": 30,
@@ -2139,6 +2139,56 @@
    "summary": "Munger told the true story of a Catholic priest told he had a 'widowmaker' in his chest at a Redding hospital, who didn't believe it and blew the whistle on unnecessary surgery.",
    "sources": [
     "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/04-annual-meetings/2017-berkshire-hathaway-annual-meeting.md#L1315"
+   ]
+  },
+  {
+   "date": "1996",
+   "episode": "Li Lu's first impression: distant",
+   "status": "Firsthand account by Li Lu",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Li Lu met Munger at a mutual friend's house in Los Angeles when Munger was 72; his first impression was 'distant,' a man absorbed in his own topics.",
+   "sources": [
+    "https://greenbackd.com/2010/07/02/li-lus-introduction-to-poor-charlies-almanac"
+   ]
+  },
+  {
+   "date": "2000s",
+   "episode": "Always there first for breakfast",
+   "status": "Li Lu's account as retold",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Li Lu kept arriving earlier for breakfasts and Munger was always already there with the papers read; when Li Lu came an hour early at 6:30, Munger strolled in at 6:45 with a pile of newspapers.",
+   "sources": [
+    "https://greenbackd.com/2010/07/02/li-lus-introduction-to-poor-charlies-almanac"
+   ]
+  },
+  {
+   "date": "2023-11-30",
+   "episode": "Li Lu's Facebook eulogy",
+   "status": "Social post · Fortune",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Li Lu eulogized Munger on Facebook as an embodiment of modern Confucianism, stressing his moral compass and love of teaching.",
+   "sources": [
+    "https://fortune.com/2023/12/04/chinese-warren-buffett-li-lu-eulogy-charlie-munger/"
+   ]
+  },
+  {
+   "date": "2000s",
+   "episode": "Commodore Charlie's catamaran",
+   "status": "Almanack family chapter",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "The Almanack has a section on 'Commodore Charlie' and the enormous catamaran he built, with Buffett joking that only two people know why.",
+   "sources": [
+    "https://ia904709.us.archive.org/20/items/poor-charlies-almanack-the-wit-and-wisdom-of-charles-t.-munger-pdfdrive/Poor%20Charlie%E2%80%99s%20Almanack_%20The%20Wit%20and%20Wisdom%20of%20Charles%20T.%20Munger%20%28%20PDFDrive%20%29.pdf"
+   ]
+  },
+  {
+   "date": "1959",
+   "episode": "Lunch at the Omaha Club",
+   "status": "Reference entry",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "When he met Buffett over lunch at the Omaha Club, the two began talking about investments and never stopped.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Charlie_Munger"
    ]
   }
  ]
