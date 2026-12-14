@@ -5,12 +5,12 @@ A structured Markdown index of Charles T. Munger's public record (1924–2023): 
 ## Browse the archive
 
 - [Catalog](CATALOG.md) for every indexed talk, letter, interview and book.
-- [Stories and personal accounts](09-stories-and-personal-accounts/README.md): 100 episodes with verification status and sources.
+- [Stories and personal accounts](09-stories-and-personal-accounts/README.md): 108 episodes with verification status and sources.
 
 ## Archive statistics
 
 - **Indexed documents:** 104 Markdown files with YAML frontmatter
-- **Stories:** 100 sourced episodes
+- **Stories:** 108 sourced episodes
 - **Time span:** 1979–2023
 - **Machine-readable index:** [`CATALOG.json`](CATALOG.json) and [`CATALOG.md`](CATALOG.md)
 
@@ -26,7 +26,7 @@ A structured Markdown index of Charles T. Munger's public record (1924–2023): 
 | [`06-essays-and-op-eds/`](06-essays-and-op-eds/) | Essays, Parables and Op-Eds | 3 |
 | [`07-books/`](07-books/) | Books by and about Munger | 4 |
 | [`08-recommended-books/`](08-recommended-books/) | Books Munger Recommended | 9 |
-| [`09-stories-and-personal-accounts/`](09-stories-and-personal-accounts/) | Stories and Personal Accounts | 100 stories |
+| [`09-stories-and-personal-accounts/`](09-stories-and-personal-accounts/) | Stories and Personal Accounts | 108 stories |
 
 ## Metadata schema (YAML frontmatter)
 

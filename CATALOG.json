@@ -3,7 +3,7 @@
  "author": "Charles T. Munger",
  "generated": "December 13, 2026",
  "total_documents": 104,
- "total_stories": 100,
+ "total_stories": 108,
  "by_folder": {
   "01-speeches-and-talks": 11,
   "02-berkshire-meeting-remarks": 30,
@@ -1858,6 +1858,87 @@
    "sources": [
     "https://www.stripe.press/poor-charlies-almanack/book",
     "https://rpc.cfainstitute.org/blogs/enterprising-investor/2023/book-review-poor-charlies-almanack"
+   ]
+  },
+  {
+   "date": "1997",
+   "episode": "Lunch at the club where everyone knew him",
+   "status": "Firsthand account by Jim Sinegal · biography",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "When Costco's Jim Sinegal took Munger to lunch at the California Club to recruit him for the board, Sinegal reckoned all 400 people in the room knew Charlie.",
+   "sources": [
+    "https://catalogimages.wiley.com/images/db/pdf/0471244732.pdf"
+   ]
+  },
+  {
+   "date": "1993",
+   "episode": "Breakfast with a cold caller from Australia",
+   "status": "Firsthand account by the guest",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "An Australian fund manager cold-called Munger's Los Angeles office, charmed his assistant, and got invited to a one-on-one breakfast at the California Club.",
+   "sources": [
+    "https://www.sohnheartsandminds.com.au/media/what-charlie-munger-taught-me-over-breakfast-about-investing"
+   ]
+  },
+  {
+   "date": "2005",
+   "episode": "The teenage neighbor with a Hebrew Bible",
+   "status": "Firsthand account by the neighbor · WSJ reporting",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "At 81, Munger opened his Hancock Park door to 17-year-old neighbor Avi Mayer, who handed him a Hebrew Five Books of Moses because he thought Munger was Jewish. Munger wasn't, but he took the kid under his wing, gave him books and made sure kosher meals were served.",
+   "sources": [
+    "https://thefantasticlife.com/2026/10/14/the-untold-story-of-charlie-mungers-final-years/",
+    "https://finance.yahoo.com/news/charlie-munger-wasnt-jewish-struggling-150107909.html"
+   ]
+  },
+  {
+   "date": "2017–2023",
+   "episode": "Picking paint colors for the neighbor's apartments",
+   "status": "WSJ reporting",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Munger, Mayer and partner Roy Gradon bought nearly 10,000 garden apartments; in his last years Munger weighed in on neighborhoods, construction and even paint colors, and loved one property for sitting across from a new Costco.",
+   "sources": [
+    "https://x.com/FarroYossi/status/2025566211560374376"
+   ]
+  },
+  {
+   "date": "1950s",
+   "episode": "A house designed by his architect uncle",
+   "status": "Almanack biography",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Before the money, Munger built a South Pasadena house designed by his uncle Frederick Scott for his first family.",
+   "sources": [
+    "https://ia800702.us.archive.org/33/items/poor-charlies-almanack-the-wit-and-wisdom-of-charles-t.-munger-pdfdrive/Poor%20Charlie%E2%80%99s%20Almanack_%20The%20Wit%20and%20Wisdom%20of%20Charles%20T.%20Munger%20%28%20PDFDrive%20%29.pdf"
+   ]
+  },
+  {
+   "date": "1956",
+   "episode": "Eight kids under one roof",
+   "status": "Almanack biography",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Munger married Nancy Barry Borthwick in a small family wedding with all four children, his two girls and her two boys, there; four more followed for a total of eight.",
+   "sources": [
+    "https://ia800702.us.archive.org/33/items/poor-charlies-almanack-the-wit-and-wisdom-of-charles-t.-munger-pdfdrive/Poor%20Charlie%E2%80%99s%20Almanack_%20The%20Wit%20and%20Wisdom%20of%20Charles%20T.%20Munger%20%28%20PDFDrive%20%29.pdf"
+   ]
+  },
+  {
+   "date": "1959",
+   "episode": "Watching Buffett eat breakfast",
+   "status": "Munger's account · biography",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Munger said he considered himself tolerant, but even he was surprised watching Buffett eat breakfast: Pepsi, salted nuts, no vegetables.",
+   "sources": [
+    "https://catalogimages.wiley.com/images/db/pdf/0471244732.pdf"
+   ]
+  },
+  {
+   "date": "summers",
+   "episode": "Fishing on Star Island with Bob the dog",
+   "status": "Biography summary",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "In summer Munger fished from the family place on Star Island in Cass Lake, Minnesota, with the family dog, Bob.",
+   "sources": [
+    "https://static1.squarespace.com/static/55dbfccee4b08731143170b6/t/5eddc841dd8f8149be1d594e/1591593036950/Damn+Right%21+-+Janet+Lowe.pdf"
    ]
   }
  ]

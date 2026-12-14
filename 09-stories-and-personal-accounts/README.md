@@ -8,13 +8,14 @@ Three kinds of evidence sit here. Stories Munger told on the record at Berkshire
 
 Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telling, a reported account and a retelling carry different weight, and the status column says which one each row is.
 
-**100 episodes** across 3 sections.
+**108 episodes** across 4 sections.
 
 ## Sections
 
 - [Stories Munger told at Berkshire meetings (42)](#stories-munger-told-at-berkshire-meetings)
 - [Stories told by Buffett and others (from the Buffett archive) (37)](#stories-told-by-buffett-and-others-from-the-buffett-archive)
 - [Life episodes from reporting, books and interviews (21)](#life-episodes-from-reporting-books-and-interviews)
+- [Small moments: neighbors, family, coworkers, chance meetings (8)](#small-moments-neighbors-family-coworkers-chance-meetings)
 
 ## Stories Munger told at Berkshire meetings
 
@@ -130,3 +131,16 @@ Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telli
 | 2023-10 | Dinner at home with Acquired | Recorded interview | Weeks before his death Munger hosted the Acquired hosts at his Los Angeles home for his only long-form podcast. | [Acquired](https://www.acquired.fm/episodes/charlie-munger) |
 | 2023-11-28 | Death at 99 | Reference entry | Munger died on November 28, 2023, at 99, five weeks before his 100th birthday. | [Wikipedia](https://EN.wikipedia.com/wiki/Charlie_Munger) · [Novel Investor](https://novelinvestor.com/wise-words-from-charlie-munger/?nb=1) |
 | 2023-12-05 | Stripe Press puts the Almanack online | Publisher record | Stripe Press published a new edition of Poor Charlie's Almanack a week after his death and made the whole book free to read online. | [Stripe Press](https://www.stripe.press/poor-charlies-almanack/book) · [CFA Institute review](https://rpc.cfainstitute.org/blogs/enterprising-investor/2023/book-review-poor-charlies-almanack) |
+
+## Small moments: neighbors, family, coworkers, chance meetings
+
+| Date | Episode | Verification status | Summary | Source |
+| --- | --- | --- | --- | --- |
+| 1950s | A house designed by his architect uncle | Almanack biography | Before the money, Munger built a South Pasadena house designed by his uncle Frederick Scott for his first family. | [Poor Charlie's Almanack (archive.org)](https://ia800702.us.archive.org/33/items/poor-charlies-almanack-the-wit-and-wisdom-of-charles-t.-munger-pdfdrive/Poor%20Charlie%E2%80%99s%20Almanack_%20The%20Wit%20and%20Wisdom%20of%20Charles%20T.%20Munger%20%28%20PDFDrive%20%29.pdf) |
+| 1956 | Eight kids under one roof | Almanack biography | Munger married Nancy Barry Borthwick in a small family wedding with all four children, his two girls and her two boys, there; four more followed for a total of eight. | [Poor Charlie's Almanack (archive.org)](https://ia800702.us.archive.org/33/items/poor-charlies-almanack-the-wit-and-wisdom-of-charles-t.-munger-pdfdrive/Poor%20Charlie%E2%80%99s%20Almanack_%20The%20Wit%20and%20Wisdom%20of%20Charles%20T.%20Munger%20%28%20PDFDrive%20%29.pdf) |
+| 1959 | Watching Buffett eat breakfast | Munger's account · biography | Munger said he considered himself tolerant, but even he was surprised watching Buffett eat breakfast: Pepsi, salted nuts, no vegetables. | [Damn Right! excerpt (Wiley)](https://catalogimages.wiley.com/images/db/pdf/0471244732.pdf) |
+| 1993 | Breakfast with a cold caller from Australia | Firsthand account by the guest | An Australian fund manager cold-called Munger's Los Angeles office, charmed his assistant, and got invited to a one-on-one breakfast at the California Club. | [Sohn Hearts & Minds](https://www.sohnheartsandminds.com.au/media/what-charlie-munger-taught-me-over-breakfast-about-investing) |
+| 1997 | Lunch at the club where everyone knew him | Firsthand account by Jim Sinegal · biography | When Costco's Jim Sinegal took Munger to lunch at the California Club to recruit him for the board, Sinegal reckoned all 400 people in the room knew Charlie. | [Damn Right! excerpt (Wiley)](https://catalogimages.wiley.com/images/db/pdf/0471244732.pdf) |
+| 2005 | The teenage neighbor with a Hebrew Bible | Firsthand account by the neighbor · WSJ reporting | At 81, Munger opened his Hancock Park door to 17-year-old neighbor Avi Mayer, who handed him a Hebrew Five Books of Moses because he thought Munger was Jewish. Munger wasn't, but he took the kid under his wing, gave him books and made sure kosher meals were served. | [The Fantastic Life (WSJ excerpt)](https://thefantasticlife.com/2026/10/14/the-untold-story-of-charlie-mungers-final-years/) · [Yahoo Finance](https://finance.yahoo.com/news/charlie-munger-wasnt-jewish-struggling-150107909.html) |
+| 2017–2023 | Picking paint colors for the neighbor's apartments | WSJ reporting | Munger, Mayer and partner Roy Gradon bought nearly 10,000 garden apartments; in his last years Munger weighed in on neighborhoods, construction and even paint colors, and loved one property for sitting across from a new Costco. | [Post quoting the WSJ](https://x.com/FarroYossi/status/2025566211560374376) |
+| summers | Fishing on Star Island with Bob the dog | Biography summary | In summer Munger fished from the family place on Star Island in Cass Lake, Minnesota, with the family dog, Bob. | [Damn Right! study notes (PDF)](https://static1.squarespace.com/static/55dbfccee4b08731143170b6/t/5eddc841dd8f8149be1d594e/1591593036950/Damn+Right%21+-+Janet+Lowe.pdf) |
