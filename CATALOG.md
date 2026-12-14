@@ -2,7 +2,7 @@
 
 [Repository overview](README.md)
 
-104 indexed documents and 108 stories. Generated December 13, 2026.
+104 indexed documents and 128 stories. Generated December 13, 2026.
 
 ## Speeches, Lectures and Talks (1986–2020) (11)
 
@@ -148,6 +148,6 @@
 | 2005-01-08 | [Benjamin Franklin: An American Life (Walter Isaacson)](08-recommended-books/2005-01-08-benjamin-franklin-an-american-life-walter-isaacson.md) | book | [Farnam Street list](https://fs.blog/charlie-munger-recommended-books) |
 | 2005-01-09 | [The Richest Man in Babylon (George S. Clason)](08-recommended-books/2005-01-09-the-richest-man-in-babylon-george-s-clason.md) | book | [warren-buffett-archive, 2007 meeting](https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/04-annual-meetings/2007-berkshire-hathaway-annual-meeting.md#L999) |
 
-## Stories (108)
+## Stories (128)
 
 See [09-stories-and-personal-accounts/README.md](09-stories-and-personal-accounts/README.md).
